@@ -14,6 +14,7 @@ public class Main {
 		
 		System.out.println("celsius: "+ celsius);
 		System.out.println("Fahrenheit: " + Fahrenheit(25));
+		 System.out.println("Shaikha Alhammadi");
 	}
 
 	/** Converts degrees Celsius to degrees Fahrenheit. */
